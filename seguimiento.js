@@ -3,7 +3,7 @@
    Embudo: PageView → ViewContent → InitiateCheckout (abre/toca el formulario) → AddPaymentInfo (escribió el celular) → Purchase (envió el pedido). */
 (function () {
   var PIXEL = '1500284335528185';
-  var CLARITY = ''; // se llena cuando Dani cree el proyecto de Clarity
+  var CLARITY = 'zs0af3lom0'; // proyecto «Bienvivo tienda» en clarity.microsoft.com
 
   !function (f, b, e, v, n, t, s) {
     if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
