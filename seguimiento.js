@@ -36,8 +36,37 @@
   function datos() { return { content_name: nombre, content_ids: [ruta], content_type: 'product', currency: 'COP', value: valor() } }
 
   document.addEventListener('DOMContentLoaded', function () {
+    // hasta dónde bajan (25/50/75/100 %) — en TODAS las páginas, también la colección (12 dic)
+    var marcas = [25, 50, 75, 100];
+    window.addEventListener('scroll', function () {
+      var p = (scrollY + innerHeight) / document.documentElement.scrollHeight * 100;
+      while (marcas.length && p >= marcas[0]) { var m = marcas.shift(); cl('bajo_' + m); if (m >= 75) una('scroll75', function () { fbq('trackCustom', 'VioHastaAbajo', { ruta: ruta }) }) }
+    }, { passive: true });
+
+    // 12 dic (Clarity: 22 % de clics fallidos en los sellos): ahora responden al toque
+    var EXPLICA = [
+      [/antes de pagar/i, 'Cuando el mensajero llega, abres el paquete y revisas tu prenda antes de pagarle.'],
+      [/env[ií]o gratis/i, 'No pagas domicilio: el envío a toda Colombia va incluido en el precio.'],
+      [/pagas al recibir/i, 'No pagas nada por adelantado. Pagas en efectivo cuando te llega.']
+    ];
+    document.querySelectorAll('.sellos > div').forEach(function (d) {
+      d.style.cursor = 'pointer';
+      d.addEventListener('click', function () {
+        var txt = d.textContent || '';
+        cl('toco_sello');
+        if (/whatsapp/i.test(txt)) { location.href = 'https://wa.me/573212726859'; return }
+        var e = EXPLICA.filter(function (x) { return x[0].test(txt) })[0];
+        if (!e) return;
+        var sm = d.querySelector('small.explica');
+        if (sm) { sm.remove(); return }
+        sm = document.createElement('small'); sm.className = 'explica'; sm.textContent = e[1];
+        sm.style.cssText = 'display:block;margin-top:6px;font-size:12px;line-height:1.35;opacity:.85';
+        d.appendChild(sm);
+      });
+    });
+
     var f = document.getElementById('f');
-    if (!f) return; // página de colección: solo PageView
+    if (!f) return; // página de colección: sin formulario
     fbq('track', 'ViewContent', datos());
 
     var abrir = function () { una('ic', function () { fbq('track', 'InitiateCheckout', datos()); cl('abrio_formulario') }) };
@@ -54,11 +83,5 @@
       una('compra', function () { fbq('track', 'Purchase', datos()); cl('envio_pedido') });
     });
 
-    // hasta dónde bajan (25/50/75/100 %)
-    var marcas = [25, 50, 75, 100];
-    window.addEventListener('scroll', function () {
-      var p = (scrollY + innerHeight) / document.documentElement.scrollHeight * 100;
-      while (marcas.length && p >= marcas[0]) { var m = marcas.shift(); cl('bajo_' + m); if (m >= 75) una('scroll75', function () { fbq('trackCustom', 'VioHastaAbajo', { ruta: ruta }) }) }
-    }, { passive: true });
   });
 })();
