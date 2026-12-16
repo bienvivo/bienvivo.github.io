@@ -1,0 +1,123 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cámara con detector de humo | Bienvivo</title><meta name="description" content="Cámara que se enrosca en la roseta del bombillo, detecta humo y movimiento y te avisa al celular. $129.900, envío gratis y pagas al recibir.">
+<meta property="og:image" content="https://bienvivo.github.io/camara-humo/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:#141414;background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}button{font:inherit;cursor:pointer}
+.wrap{max-width:520px;margin:0 auto}
+.barra{background:#111;color:#fff;font-size:11px;letter-spacing:.14em;text-align:center;padding:8px 10px;font-weight:500}
+.cab{display:flex;justify-content:center;align-items:center;height:54px;border-bottom:1px solid #eee}
+.cab b{font-family:'Playfair Display',serif;font-size:24px;letter-spacing:.02em;font-weight:600}
+.gal{position:relative}
+.tira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.tira::-webkit-scrollbar{display:none}
+.tira figure{flex:0 0 100%;scroll-snap-align:center;position:relative;aspect-ratio:4/5;background:#f3f1ee}
+.tira img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.sobre{position:absolute;left:0;right:0;bottom:0;padding:70px 18px 18px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;pointer-events:none}
+.sobre .k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.92}
+.sobre .n{font-family:'Playfair Display',serif;font-size:38px;line-height:1.05;font-weight:600;margin:4px 0 10px}
+.sobre .p{display:inline-flex;align-items:baseline;gap:8px;background:#fff;color:#111;border-radius:40px;padding:7px 16px;font-weight:700;font-size:20px}
+.sobre .p s{font-weight:400;font-size:13px;color:#888}
+.sobre .e{display:block;margin-top:9px;font-size:13px;font-weight:500}
+.puntos{position:absolute;top:12px;right:12px;display:flex;gap:5px}.puntos i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}.puntos i.on{background:#fff}
+.mini{display:flex;gap:8px;padding:10px 14px;overflow-x:auto}.mini img{width:58px;height:72px;object-fit:cover;object-position:50% 10%;border-radius:8px;opacity:.55;border:2px solid transparent}.mini img.on{opacity:1;border-color:#111}
+.info{padding:8px 18px 0}
+h1{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#b3261e;font-weight:600;margin-top:6px}.elige{font-size:27px;font-weight:700;line-height:1.1;margin-top:2px;letter-spacing:-.01em}
+.frase{color:#555;font-size:14px;margin-top:6px}.frase b{color:#111}
+.precio{display:flex;align-items:center;gap:10px;margin:12px 0 4px}.precio b{font-size:26px}.precio s{color:#999}.precio em{font-style:normal;background:#111;color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:20px}
+.sub{font-size:13px;color:#2e7d32;font-weight:600}
+.bloq{margin-top:20px}.bloq h3{font-size:12px;letter-spacing:.14em;font-weight:600;margin-bottom:9px}.bloq h3 span{font-weight:400;letter-spacing:0;color:#555;text-transform:none}
+.cols{display:flex;gap:10px;flex-wrap:wrap}
+.cols button{display:flex;align-items:center;gap:8px;border:1.5px solid #ddd;background:#fff;border-radius:40px;padding:6px 14px 6px 6px;font-size:14px}
+.cols button i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+.cols button.on{border-color:#111;box-shadow:0 0 0 1px #111}
+.tallas{display:flex;gap:10px}.tallas button{width:58px;height:48px;border:1.5px solid #ddd;background:#fff;border-radius:10px;font-size:16px;font-weight:600}
+.tallas button.on{background:#111;color:#fff;border-color:#111}
+.tallas.mal button{border-color:#d32f2f}.aviso-t{color:#d32f2f;font-size:13px;margin-top:6px;display:none}.tallas.mal+.aviso-t{display:block}
+.ayuda{font-size:13px;color:#555;margin-top:8px}.ayuda a{color:#111}
+.ofs{display:grid;gap:10px}
+.of{display:flex;align-items:center;gap:12px;border:1.5px solid #ddd;border-radius:14px;padding:13px 14px;position:relative}
+.of input{accent-color:#111;width:20px;height:20px}.of div{flex:1}.of b{display:block;font-size:15px}.of span{font-size:12.5px;color:#555}.of strong{font-size:17px}
+.of.on{border-color:#111;background:#faf8f5}.of em{position:absolute;top:-10px;right:12px;background:#c62828;color:#fff;font-style:normal;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px}
+.cta{display:block;width:100%;margin-top:20px;background:#111;color:#fff;border:0;border-radius:14px;padding:17px 10px;font-size:17px;font-weight:700;letter-spacing:.03em;text-align:center;text-decoration:none}
+.cta small{display:block;font-size:12px;font-weight:400;opacity:.85;margin-top:3px;letter-spacing:0}
+.sellos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.sellos div{text-align:center;font-size:11.5px;line-height:1.3;color:#333;background:#f6f4f1;border-radius:12px;padding:10px 4px}
+.sellos svg,.rasgos svg{width:24px;height:24px;fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;display:block;margin:0 auto 5px}
+.navidad{margin-top:14px;background:#fff4f2;border:1px solid #f3d0c8;color:#8a2a17;border-radius:12px;padding:11px 13px;font-size:13.5px}
+.rasgos{list-style:none;margin-top:22px;display:grid;gap:12px}.rasgos li{display:flex;gap:10px;font-size:14px}.rasgos svg{margin:0;flex:0 0 22px;width:22px;height:22px}.rasgos b{display:block}.rasgos span{color:#555;font-size:13px}
+.hist{margin-top:26px}.hist img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+.hist div{padding:16px 18px 0}.hist h2{font-family:'Playfair Display',serif;font-size:24px;font-weight:600}.hist p{color:#444;font-size:14.5px;line-height:1.55;margin-top:8px}
+.faq{margin:26px 18px 0;border-top:1px solid #eee}.faq details{border-bottom:1px solid #eee}
+.faq summary{list-style:none;padding:16px 0;font-weight:600;font-size:15px;display:flex;justify-content:space-between}.faq summary::after{content:'+';font-weight:400;font-size:20px}.faq details[open] summary::after{content:'–'}
+.faq p{padding:0 0 16px;color:#444;font-size:14px;line-height:1.55}.faq a{color:#111}
+.pie{text-align:center;color:#888;font-size:12px;padding:28px 18px 110px}
+.fijo{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+.fijo.ver{transform:none}.fijo .cta{margin:0 auto;max-width:520px;padding:14px}
+.velo{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;opacity:0;pointer-events:none;transition:opacity .2s}
+.hoja{position:fixed;left:0;right:0;bottom:0;z-index:31;background:#fff;border-radius:20px 20px 0 0;max-height:92vh;overflow-y:auto;transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);padding:8px 18px calc(18px + env(safe-area-inset-bottom))}
+body.abierta .velo{opacity:1;pointer-events:auto}body.abierta .hoja{transform:none}body.abierta{overflow:hidden}body.abierta .fijo{transform:translateY(110%)}
+.hoja .asa{width:44px;height:5px;border-radius:5px;background:#ddd;margin:4px auto 10px}
+.hoja .tit{display:flex;justify-content:space-between;align-items:center}.hoja .tit h2{font-size:19px}.hoja .x{border:0;background:#f2f2f2;width:34px;height:34px;border-radius:50%;font-size:18px}
+.res{display:flex;gap:12px;align-items:center;background:#f6f4f1;border-radius:14px;padding:10px;margin:12px 0}
+.res img{width:56px;height:70px;object-fit:cover;object-position:50% 10%;border-radius:8px}.res b{display:block;font-size:14.5px}.res span{font-size:13px;color:#555}.res strong{margin-left:auto;font-size:16px}
+.p2{display:none;gap:8px;margin-bottom:10px;align-items:center}.p2.ver{display:flex}.p2 span{font-size:13px;font-weight:600;white-space:nowrap}
+.hoja label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+.hoja input,.hoja select{width:100%;border:1.5px solid #ddd;border-radius:12px;padding:13px 12px;font:inherit;font-size:16px;background:#fff;color:#111}
+.hoja input:focus,.hoja select:focus{outline:0;border-color:#111}
+.hoja .nota{font-size:12px;color:#666;margin-top:4px}
+.hoja .cta{background:#1f8f3a}
+.ok{display:none;text-align:center;padding:26px 6px 10px}.ok h2{font-size:22px;margin:10px 0 6px}.ok p{color:#444;font-size:14.5px;line-height:1.5}
+.ok a{display:inline-block;margin-top:16px;background:#1f8f3a;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px}
+
+.sobre .n{font-size:32px}.hist video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee}
+.tira img{object-position:50% 50%}.mini img{object-position:50% 50%}.res img{object-position:50% 50%}.hist img{object-position:50% 50%}
+.pasos{counter-reset:p;list-style:none;margin:12px 0 0}.pasos li{counter-increment:p;display:flex;gap:12px;font-size:14.5px;line-height:1.45;margin-bottom:12px;color:#333}
+.pasos li::before{content:counter(p);flex:0 0 28px;height:28px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.gift{margin-top:14px;background:#fff8e6;border:1px solid #efdba6;color:#6b4c00;border-radius:12px;padding:11px 13px;font-size:13.5px}.fuente{font-size:12px!important;color:#777!important}.fuente a{color:#555}</style><script src="/seguimiento.js?v=3" defer></script></head><body>
+<div class="barra">ENVÍO GRATIS · PAGAS AL RECIBIR</div><div class="wrap"><header class="cab"><b>Bienvivo</b></header>
+<div class="gal"><div class="tira" id="tira"><figure><img src="img/hero.jpg" alt="Cámara instalada en la roseta del techo" fetchpriority=high><div class="sobre" style="background:none;padding:0 14px 14px"><span class="p">$129.900 <small style="font-size:12.5px;font-weight:500">envío gratis · pagas al recibir</small></span></div></figure><figure><img src="img/humo.jpg" alt="Sala con humo y la cámara en el techo" loading=lazy></figure><figure><img src="img/noche.jpg" alt="Visión de noche en la entrada de la casa" loading=lazy></figure><figure><img src="img/instala.jpg" alt="Se enrosca en la roseta del bombillo" loading=lazy></figure><figure><img src="img/caja.jpg" alt="Lo que trae la caja" loading=lazy></figure><figure><img src="img/regalo.jpg" alt="Libro 365 Recetas 2027 y Mapa de sueños" loading=lazy></figure></div><div class="puntos" id="puntos"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="mini" id="mini"><img src="img/hero.jpg" data-i="0" alt=""><img src="img/humo.jpg" data-i="1" alt=""><img src="img/noche.jpg" data-i="2" alt=""><img src="img/instala.jpg" data-i="3" alt=""><img src="img/caja.jpg" data-i="4" alt=""><img src="img/regalo.jpg" data-i="5" alt=""></div>
+<section class="info"><h1>Cámara con detector de humo</h1><p class="elige">Sal de viaje y cuida tu casa desde el celular</p>
+<p class="frase">Se enrosca donde va el bombillo. Si detecta humo o movimiento, te avisa. <b>No pagas nada ahora.</b></p>
+<div class="precio"><b>$129.900</b><em>Envío gratis</em></div><input type="radio" name="oferta" value="1 cámara|129900|1" checked hidden>
+<a class="cta" href="#pedido" id="abrir">QUIERO LA MÍA AHORA<small>No pagas nada ahora · pagas al recibir</small></a><div class="sellos"><div><svg viewBox="0 0 24 24"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Envío gratis a toda Colombia</div><div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg>Pagas al recibir</div><div><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>Garantía de 30 días</div></div>
+<div class="gift">🎁 <b>De regalo:</b> libro digital «365 Recetas 2027» y Mapa de sueños para imprimir. Te llegan por WhatsApp después de recibir tu cámara.</div>
+<div class="navidad">🎄 Pide antes del 19 de diciembre y te llega antes de Nochebuena (ciudades principales).</div><ul class="rasgos"><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Detecta humo</b><span>y te manda la alerta al celular</span></div></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Detecta movimiento</b><span>te avisa si alguien entra</span></div></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>La ves en vivo</b><span>desde donde estés, con la app y WiFi</span></div></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Gira 355°</b><span>y 90° hacia arriba y abajo, lo mueves desde el celular</span></div></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Ve de noche a color</b><span>con sus luces LED</span></div></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Hablas y escuchas</b><span>audio de ida y vuelta desde la app</span></div></li></ul></section>
+<section class="hist"><video autoplay muted loop playsinline preload="none" poster="img/humo.jpg" aria-label="Demostración ilustrativa"><source src="img/humo.mp4" type="video/mp4"></video><div><h2>Diciembre y enero son los meses con más incendios</h2><p>Una vela, una extensión navideña recargada, un corto cuando no hay nadie en casa. Con la cámara te enteras en el celular y puedes ver qué está pasando para pedir ayuda a tiempo.</p>
+<p class="fuente">Fuente: <a href="https://bogota.gov.co/mi-ciudad/emergencias/bomberos-bogota-evidencia-incremento-de-incendios-en-epoca-decembrina">Bomberos Bogotá</a>. Imágenes ilustrativas.</p></div></section>
+<section class="hist"><video autoplay muted loop playsinline preload="none" poster="img/instala.jpg" aria-label="Demostración ilustrativa"><source src="img/instala.mp4" type="video/mp4"></video><div><h2>Lista en unos 15 minutos</h2><ol class="pasos"><li>Quita el bombillo y enrosca la cámara en la roseta. Si no tienes roseta, usa la base que trae la caja.</li><li>Enciende el interruptor y conéctala al WiFi con la app.</li><li>Ábrela en tu celular y activa las alertas de humo y movimiento.</li></ol></div></section>
+<section class="faq"><details><summary>¿Cómo se instala?</summary><p>Se enrosca en la roseta del bombillo, como un bombillo normal (rosca E27). Si no tienes roseta, la caja trae su propia base con chazos y tornillos. No se conecta en un tomacorriente de pared.</p></details><details><summary>¿Necesita internet?</summary><p>Sí. Para verla desde lejos y recibir las alertas la casa debe tener WiFi y energía, y el interruptor de ese bombillo debe quedar encendido.</p></details><details><summary>¿Cómo me avisa si hay humo?</summary><p>Cuando detecta humo te manda una alerta al celular y puedes abrir la cámara en vivo para ver qué pasa. Es una ayuda para enterarte a tiempo: no apaga el fuego, no llama a los bomberos ni reemplaza una alarma certificada.</p></details><details><summary>¿Graba?</summary><p>Sí, en una memoria microSD de hasta 128 GB, que no viene incluida.</p></details><details><summary>¿Qué trae la caja?</summary><p>La cámara, la base para el techo, chazos con tornillos y el manual.</p></details><details><summary>¿Cuándo me llega el regalo?</summary><p>El libro «365 Recetas 2027» y el Mapa de sueños son digitales. Te los mandamos en PDF por WhatsApp después de que recibes tu cámara.</p></details><details><summary>¿Cómo pago?</summary><p>En efectivo cuando te llega. No pagas nada por adelantado y el envío va incluido.</p></details><details><summary>¿Cuánto se demora?</summary><p>Despachamos desde Bogotá. A ciudades principales llega en unos 2 días hábiles; a municipios puede tardar un poco más. Pidiendo antes del 19 de diciembre te llega antes de Nochebuena en ciudades principales.</p></details><details><summary>¿Tiene garantía?</summary><p>Sí: 30 días si llega con un daño y 3 meses si deja de funcionar.</p></details><details><summary>¿Puedo hablar con alguien?</summary><p>Claro, escríbenos al <a href="https://wa.me/573212726859?text=Hola, quiero la cámara con detector de humo">WhatsApp 321 272 6859</a>.</p></details></section>
+<p class="pie">Bienvivo · Bogotá, Colombia · Pago contraentrega</p></div>
+<div class="fijo" id="fijo"><a class="cta" href="#pedido">QUIERO LA MÍA · $129.900<small>Pagas al recibir</small></a></div><div class="velo" id="velo"></div>
+<div class="hoja" id="hoja" role="dialog" aria-label="Completa tu pedido"><div class="asa"></div><form id="f" novalidate>
+<div class="tit"><h2>Completa tu pedido</h2><button type="button" class="x" id="cerrar" aria-label="Cerrar">✕</button></div>
+<div class="res"><img src="img/hero.jpg" alt=""><div><b>Cámara con detector de humo</b><span>1 cámara + regalos digitales</span></div><strong>$129.900</strong></div>
+<label for="tel">Celular (WhatsApp)</label><input id="tel" name="telefono" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" required><p class="nota">Por aquí te confirmamos el pedido.</p>
+<label for="nom">Nombre y apellido</label><input id="nom" name="nombre" autocomplete="name" required>
+<label for="dep">Departamento</label><select id="dep" name="departamento" required><option value="" disabled selected>Elige tu departamento</option><option>Bogotá D.C.</option><option>Antioquia</option><option>Atlántico</option><option>Bolívar</option><option>Boyacá</option><option>Caldas</option><option>Caquetá</option><option>Casanare</option><option>Cauca</option><option>Cesar</option><option>Chocó</option><option>Córdoba</option><option>Cundinamarca</option><option>Huila</option><option>La Guajira</option><option>Magdalena</option><option>Meta</option><option>Nariño</option><option>Norte de Santander</option><option>Putumayo</option><option>Quindío</option><option>Risaralda</option><option>San Andrés</option><option>Santander</option><option>Sucre</option><option>Tolima</option><option>Valle del Cauca</option><option>Arauca</option><option>Amazonas</option><option>Guainía</option><option>Guaviare</option><option>Vaupés</option><option>Vichada</option></select><label for="ciu">Ciudad o municipio</label><input id="ciu" name="ciudad" required>
+<label for="dir">Dirección y barrio</label><input id="dir" name="direccion" autocomplete="street-address" placeholder="Calle, número, barrio, casa o apto" required>
+<button class="cta" type="submit" id="enviar">CONFIRMAR PEDIDO · $129.900<small>Pagas en efectivo al recibir · envío gratis</small></button></form>
+<div class="ok" id="listo"><div style="font-size:46px">🎉</div><h2>¡Pedido recibido!</h2><p>En unos minutos te escribimos por WhatsApp para confirmar tu dirección. No tienes que pagar nada ahora.</p><a href="https://wa.me/573212726859?text=Hola, acabo de pedir la cámara con detector de humo">Escribirnos por WhatsApp</a></div></div>
+<script>
+const PROD="Cámara con detector de humo",RUTA="camara-humo",PRECIO=129900,API='https://bienvivo.netlify.app/api/pedido/';
+const T=document.getElementById('tira'),P=[...document.querySelectorAll('#puntos i')],M=[...document.querySelectorAll('#mini img')],f=document.getElementById('f');
+const marca=()=>{const i=Math.round(T.scrollLeft/T.clientWidth);P.forEach((p,k)=>p.classList.toggle('on',k==i));M.forEach((m,k)=>m.classList.toggle('on',k==i))};
+T.addEventListener('scroll',marca,{passive:true});marca();M.forEach(m=>m.onclick=()=>T.scrollTo({left:T.clientWidth*m.dataset.i,behavior:'smooth'}));
+function abrir(e){e.preventDefault();document.body.classList.add('abierta');setTimeout(()=>f.telefono.focus({preventScroll:true}),320)}
+function cerrar(){document.body.classList.remove('abierta')}
+document.querySelectorAll('a[href="#pedido"]').forEach(a=>a.addEventListener('click',abrir));
+document.getElementById('cerrar').onclick=cerrar;document.getElementById('velo').onclick=cerrar;
+const FJ=document.getElementById('fijo');new IntersectionObserver(([e])=>FJ.classList.toggle('ver',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(document.getElementById('abrir'));
+const VIVO=!/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+function cuerpo(x){const F=new FormData(f);return JSON.stringify(Object.assign({producto:PROD,ruta:RUTA,oferta:'1 cámara',total:PRECIO,nombre:F.get('nombre'),telefono:F.get('telefono'),departamento:F.get('departamento'),ciudad:F.get('ciudad'),direccion:F.get('direccion'),detalle:'1 cámara blanca',transportadora:'La más rápida'},x||{}))}
+const manda=b=>VIVO?fetch(API,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:b,keepalive:true}):(console.log('prueba',b),Promise.resolve());
+let pz,pu='';function parcial(){if((f.telefono.value||'').replace(/\D/g,'').length<10)return;const b=cuerpo({parcial:1});if(b==pu)return;pu=b;manda(b).catch(()=>{})}
+f.addEventListener('input',()=>{clearTimeout(pz);pz=setTimeout(parcial,1500)});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden'&&f.style.display!='none'){clearTimeout(pz);parcial()}});
+f.addEventListener('submit',async e=>{e.preventDefault();clearTimeout(pz);
+for(const el of f.querySelectorAll('[required]')){if(!String(el.value).trim()||(el.name=='telefono'&&el.value.replace(/\D/g,'').length<10)){el.style.borderColor='#d32f2f';el.focus();el.addEventListener('input',()=>el.style.borderColor='',{once:true});return}}
+const bt=document.getElementById('enviar');bt.disabled=true;bt.style.opacity=.6;
+try{await manda(cuerpo());f.style.display='none';document.getElementById('listo').style.display='block'}catch(_){const F=new FormData(f);location.href='https://wa.me/573212726859?text='+encodeURIComponent(`Hola, quiero pedir ${PROD} pago contraentrega.\nNombre: ${F.get('nombre')}\nCelular: ${F.get('telefono')}\n${F.get('direccion')}, ${F.get('ciudad')}, ${F.get('departamento')}`)}});
+</script></body></html>
